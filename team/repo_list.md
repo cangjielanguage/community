@@ -2,7 +2,7 @@
 
 本文档旨在为仓颉语言PMC下各个Team明确仓库责任田。
 
-社区项目数量共计 322 个，其中精品三方库项目共计 291 个。
+社区项目数量共计 323 个，其中精品三方库项目共计 291 个。
 
 ## 一、仓颉语言 PMC仓库归属关系列表
 
@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td rowspan="2">Compiler Team</td>
-    <td rowspan="2"><a href="https://atomgit.com/Timi3">@Timi3</a> / <a href="https://atomgit.com/Jiangjiji0527">@Jiangjiji0527</a></td>
+    <td rowspan="2"><a href="https://atomgit.com/Timi3">@Timi3</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_compiler">cangjie_compiler</a></td>
   </tr>
@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td rowspan="1">Document Team</td>
-    <td rowspan="1"><a href="https://atomgit.com/huster_zwy">@huster_zwy</a> / <a href="https://atomgit.com/amy_mayun">@amy_mayun</a></td>
+    <td rowspan="1"><a href="https://atomgit.com/amy_mayun">@amy_mayun</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_docs">cangjie_docs</a></td>
   </tr>
@@ -63,7 +63,7 @@
   </tr>
   <tr>
     <td rowspan="2">Infrastructure Team</td>
-    <td rowspan="2"><a href="https://atomgit.com/masaijun">@masaijun</a></td>
+    <td rowspan="2"><a href="https://atomgit.com/zhoujing106">@zhoujing106</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_build">cangjie_build</a></td>
   </tr>
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td rowspan="1">Multi-platform Team</td>
-    <td rowspan="1"><a href="https://atomgit.com/JasmineZhu">@JasmineZhu</a></td>
+    <td rowspan="1"><a href="https://atomgit.com/Boommmmmm)">@Boommmmmm</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_multiplatform_interop">cangjie_multiplatform_interop</a></td>
   </tr>
@@ -167,7 +167,7 @@
   </tr>
   <tr>
     <td rowspan="2">QA Team</td>
-    <td rowspan="2"><a href="https://atomgit.com/BestLeon">@BestLeon</a></td>
+    <td rowspan="2"><a href="https://atomgit.com/gcw_soeAfXvg">@liuxiaoying</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_test_framework">cangjie_test_framework</a></td>
   </tr>
@@ -176,10 +176,14 @@
     <td><a href="https://atomgit.com/Cangjie/cangjie_test">cangjie_test</a></td>
   </tr>
   <tr>
-    <td rowspan="1">Release Team</td>
-    <td rowspan="1"><a href="https://atomgit.com/frank83">@frank83</a> / <a href="https://atomgit.com/r4hl">@r4hl</a></td>
+    <td rowspan="2">Release Team</td>
+    <td rowspan="2"><a href="https://atomgit.com/frank83">@frank83</a> / <a href="https://atomgit.com/r4hl">@r4hl</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/nightly_build">nightly_build</a></td>
+  </tr>
+  <tr>
+    <td>Cangjie</td>
+    <td><a href="https://gitcode.com/Cangjie/cangjie_roadmap">cangjie_roadmap</a></td>
   </tr>
   <tr>
     <td rowspan="1">Runtime Team</td>
@@ -229,7 +233,7 @@
   </tr>
   <tr>
     <td rowspan="300">TPC Team</td>
-    <td rowspan="300"><a href="https://atomgit.com/masaijun">@masaijun</a></td>
+    <td rowspan="300"><a href="https://atomgit.com/xdst">@xdst</a></td>
     <td>Cangjie-TPC</td>
     <td><a href="https://atomgit.com/Cangjie-TPC/lottie-ffi">lottie-ffi</a></td>
   </tr>

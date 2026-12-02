@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td rowspan="1">Multi-platform Team</td>
-    <td rowspan="1"><a href="https://atomgit.com/Boommmmmm)">@Boommmmmm</a></td>
+    <td rowspan="1"><a href="https://atomgit.com/Boommmmmm">@Boommmmmm</a></td>
     <td>Cangjie</td>
     <td><a href="https://atomgit.com/Cangjie/cangjie_multiplatform_interop">cangjie_multiplatform_interop</a></td>
   </tr>
